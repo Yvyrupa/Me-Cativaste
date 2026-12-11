@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Uma carta para Jude Blue</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="Carta de amor em página única, com papel elegante e tipografia serifada, revelação suave dos parágrafos e um coração desenhado por ondas. No final, dois botões abrem telas cheias em arte ASCII: fogos de artifício em formato de coração e girassóis feitos de corações.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Lora:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#f3ece3;--paper:#fffcf7;--ink:#33292a;--muted:#8a7a72;--accent:#a05a5e;--line:#e6d8cb;--heart:#b76570;--rs:18px;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#150e14;--paper:#1f1520;--ink:#efe3de;--muted:#a8948f;--accent:#e49aa0;--line:#3a2a38;--heart:#e8858f;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#150e14;--paper:#1f1520;--ink:#efe3de;--muted:#a8948f;--accent:#e49aa0;--line:#3a2a38;--heart:#e8858f;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;padding:32px 14px;background:radial-gradient(120% 80% at 50% 0,var(--paper),var(--bg));background-color:var(--bg);color:var(--ink);font:var(--rs)/1.85 Lora,Georgia,serif}
+main{width:min(100%,760px);margin:0 auto;padding:clamp(28px,7vw,68px);background:var(--paper);border:1px solid var(--line);border-radius:4px;box-shadow:0 18px 50px rgba(60,30,30,.12),inset 0 0 0 8px var(--paper),inset 0 0 0 9px var(--line)}
+.eyebrow{margin:0;color:var(--muted);font:500 .72rem/1.5 Lora,serif;letter-spacing:.3em;text-transform:uppercase;text-align:center}
+h1{margin:6px 0 4px;color:var(--accent);font:italic 500 clamp(2.4rem,10vw,4rem)/1.1 "Cormorant Garamond",Georgia,serif;letter-spacing:.08em;text-align:center}
+.orn{margin:0 0 26px;color:var(--heart);text-align:center;letter-spacing:.6em;font-size:1rem}
+.tools{display:flex;justify-content:center;align-items:center;gap:8px;margin:0 0 34px;font-size:.78rem;color:var(--muted)}
+button{font:inherit;cursor:pointer;color:inherit}
+.tools button{border:1px solid var(--line);border-radius:99px;padding:5px 12px;background:none;color:var(--muted)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.hi{margin:0 0 20px;font:italic 500 1.9rem/1.2 "Cormorant Garamond",Georgia,serif;color:var(--accent)}
+.letter p{margin:0 0 1.5rem;font-size:var(--rs);hyphens:auto}
+.letter p:not(:last-child)::after{content:"· · ·";content:"· · ·"/"";display:block;margin-top:1.4rem;text-align:center;color:var(--heart);letter-spacing:.7em;font-size:.8rem}
+.initial{color:var(--accent);font:500 1.5em/1 "Cormorant Garamond",Georgia,serif}
+.letter p:first-child .initial{float:left;font-size:4.2em;line-height:.8;margin:.08em .1em 0 0}
+.formula{margin:38px auto 26px;padding:24px 18px;max-width:560px;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+.formula .t{margin:0 0 8px;color:var(--accent);text-align:center;font:italic 500 1.35rem "Cormorant Garamond",Georgia,serif}
+.stage{display:grid;place-items:center;margin:8px auto}
+.stage canvas{display:block;width:min(100%,420px);height:auto}
+.formula .q{margin:8px 0 14px;text-align:center;font-size:clamp(.9rem,3.6vw,1.1rem);line-height:1.7;overflow-wrap:anywhere}
+.formula .n{margin:0;font-size:.85rem;line-height:1.6;text-align:center;color:var(--muted)}
+.formula a{display:inline-block;margin-top:8px;color:var(--accent);font-weight:500;text-underline-offset:3px}
+.sig{margin:34px 0 0;text-align:right;color:var(--accent);font:italic 500 1.7rem "Cormorant Garamond",Georgia,serif}
+.act{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:38px}
+.act button{border:1px solid var(--accent);border-radius:99px;padding:11px 20px;background:none;color:var(--accent);font:.9rem ui-monospace,Menlo,Consolas,monospace;transition:.25s}
+.act button:hover{background:var(--accent);color:var(--paper)}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity 1s,transform 1s}
+.js .rv.in{opacity:1;transform:none}
+.ov{position:fixed;inset:0;z-index:50;background:#0a0510;color:#f3c9cf}
+.ov[hidden]{display:none}
+.ov canvas{display:block;width:100%;height:100%;touch-action:manipulation}
+.x{position:absolute;top:calc(env(safe-area-inset-top,0px) + 12px);right:14px;border:1px solid #f3c9cf66;border-radius:99px;padding:7px 14px;background:#0a0510aa;font:.85rem ui-monospace,Menlo,Consolas,monospace}
+.hint{position:absolute;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);margin:0;text-align:center;font:.8rem ui-monospace,Menlo,Consolas,monospace;opacity:.6;pointer-events:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}}
+@media print{body{padding:0;background:#fff}main{box-shadow:none;border:0}.tools,.act,.ov{display:none}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main>
+<p class="eyebrow">Uma carta</p>
+<h1>EU TE AMO</h1>
+<div class="orn" aria-hidden="true">♡ ♡ ♡</div>
+<div class="tools" role="group" aria-label="Ajustes de leitura"><span>tamanho do texto</span><button type="button" id="sm" aria-label="Diminuir tamanho do texto">A−</button><button type="button" id="lg" aria-label="Aumentar tamanho do texto">A+</button><button type="button" id="rs">padrão</button></div>
+<p class="hi">Jude Blue,</p>
+<section class="letter">
+<p class="rv"><span class="initial">E</span>u espero que, apesar dos momentos difíceis e dos dias complicados, você nunca se esqueça de que é incrível. Sinto muito por todas as pessoas que você já perdeu e por aquelas que não estão mais aqui para dizer o quanto têm orgulho de você e o quanto ficam felizes por quem você é. Quero que saiba que você é uma pessoa que vale a pena em todos os momentos. As dificuldades que você enfrenta e os problemas que adquiriu não diminuem seu valor como pessoa, como mulher ou como ser humano. Você continua sendo incrível, Jude Blue. Você merece ser amada e merece amor de verdade. Não precisa se culpar pelo momento que está vivendo, pelas decisões que está tomando em relação a mim ou por qualquer outra escolha da sua vida. Você não é egoísta por tentar decidir o que é melhor para si. Isso também é ser humana e viver a própria vida.</p>
+<p class="rv"><span class="initial">U</span>ma coisa que quero que você entenda é que eu não quero que se sinta obrigada a decidir nada por minha causa. Eu dei minha palavra de que vou esperar até que você consiga decidir de verdade se é isso que quer ou não. Sei que você já disse que espera que, no futuro, seja eu; eu também espero. Tenho esperança de que dê certo, mas sei que existe a possibilidade de não acontecer e também estou tentando me preparar para isso. Não quero que você sinta que precisa me escolher por causa de uma promessa, nem que tenha de me oferecer algo que não consegue oferecer agora. Quero que sua decisão seja sua.</p>
+<p class="rv"><span class="initial">T</span>enho dificuldade para expressar o que sinto. Não é falta de sentimento, nem necessariamente falta de palavras bonitas; muitas vezes é a dificuldade de transformar meus pensamentos em palavras e conseguir demonstrar o que está dentro de mim. É uma lacuna que tento melhorar de forma geral, e hoje tenho ainda mais motivos para trabalhar nisso. Comecei a estudar mais porque fiquei interessado em entender como sua cabeça funciona e também porque quero amadurecer, compreender melhor o mundo e conseguir entender você. Essa evolução vai acontecer independentemente de estarmos juntos ou não. Vou continuar vivendo e melhorando, mas espero muito que essa evolução também possa ser vivida ao seu lado. Tudo parece muito sem graça quando penso em viver sem você, embora eu saiba que continuarei seguindo em frente.</p>
+<p class="rv"><span class="initial">E</span>u admiro muito a pessoa que você é. Gosto da mãe que você é, do esforço que faz e da maneira como enfrenta os desafios, mesmo quando parece estar perto de quebrar — e até quando quebra. Você continua seguindo em frente, às vezes por um motivo que nem você consegue identificar. Sei que muitas vezes não reconhece sua própria força nem suas habilidades, mas eu vejo. Eu observo você. Também não quero que pense que sou um peso na sua vida; minha intenção é ser justamente o contrário. Sei que não posso mudar sua cabeça, resolver todos os seus problemas ou ser responsável por toda a sua felicidade. Mas acredito que posso contribuir, nem que seja um pouco, para que as coisas fiquem melhores. Quero ver você bem, esteja comigo ou não.</p>
+<p class="rv"><span class="initial">A</span>mo você do jeito que consegue ser e não quero exigir que me ame com a mesma intensidade com que amou outra pessoa. Não espero que você apague seus problemas, desapareça com suas dificuldades ou se transforme em uma pessoa diferente para que isso dê certo. Quero receber o amor e o carinho que você consegue oferecer, do jeito que você acredita e sente que pode oferecer. Para mim, o esforço e o sentimento não precisam corresponder a uma ideia de como deveriam ser; eles também aparecem naquilo que conseguimos fazer. Eu sei que tenho meus próprios problemas: eles podem me ajudar a compreender algumas coisas, mas também podem aumentar minhas inseguranças em outros momentos. Não quero que você mude quem é para caber em uma expectativa minha. Eu amo você, simplesmente.</p>
+<p class="rv"><span class="initial">M</span>esmo sabendo que esta casa não é minha, que os animais não são meus e que os problemas que você enfrenta não são originalmente meus, eu escolho lidar com essas coisas e quero contribuir para o bem-estar desse ambiente. Quero ajudar porque acredito que isso também pode fazer bem a você. Não quero deixar que o peso das coisas continue crescendo quando posso participar de alguma forma. Sei que não posso resolver tudo e que nem tudo depende de mim, mas quero cuidar do que estiver ao meu alcance. Também penso muito no Marcelo. Não sei qual será meu papel na vida dele — se serei tio, padrinho ou qualquer outra coisa —, mas nenhum título muda o carinho que já sinto por ele. Espero que ele saiba que nunca estará sozinho, que sempre terá uma mãe para quem voltar e alguém disposto a apoiá-lo. Quando olho para as fotos, para o sorriso e para os olhos dele, vejo você. Lembro das Polaroids que você me mostrou e daquele momento em que compartilhamos essas lembranças. Mesmo sem conhecê-lo de verdade ainda, a ideia de não poder cuidar dele ou de não saber como será o futuro às vezes me assusta. Ainda assim, quero que ele tenha apoio, seja qual for o lugar que eu venha a ocupar na vida dele.</p>
+<p class="rv"><span class="initial">O</span> que eu quero que você saiba é que não considero você uma pessoa complicada. Não acredito que existam pessoas simplesmente fáceis ou difíceis; existem pessoas que lidam com as coisas e expressam o que sentem de maneiras diferentes. Para mim, o que torna algumas situações difíceis é não procurar conhecer e compreender o que o outro vive. Seus problemas não fazem de você alguém impossível de amar. Eu quero aprender sobre você, entender suas dificuldades e aceitar quem você é. Gosto das suas ações, da maneira como cuida do seu filho, de como estuda, de como joga Magic e de como esse jogo é importante para você. Gosto de ouvir você explicar Magic e também de ouvir você explicar a vida quando existem conceitos que eu ainda não consigo compreender. Confiar é desafiador para mim por causa de tudo o que já aconteceu, mas, mesmo assim, acredito que você é uma das pessoas em quem mais confio. Eu espero que você nunca esqueça que merece ser amada. E, mesmo que em algum momento você não conseguisse enxergar isso em si mesma, eu ainda escolheria amar você com todo o amor que posso oferecer. Eu amo você, Jude Blue. De verdade.</p>
+</section>
+<section class="formula rv" aria-label="Animação de ondas formando um coração">
+<p class="t">quando as ondas encontram seu caminho</p>
+<div class="stage"><canvas id="wave" width="640" height="460" role="img" aria-label="Animação gráfica: ondas senoidais se propagam, se aproximam e se organizam até formar o contorno de um coração pulsante."></canvas></div>
+<p class="q">x = 16 sen³(t)<br>y = 13 cos(t) − 5 cos(2t) − 2 cos(3t) − cos(4t)</p>
+<p class="n">Ondas senoidais se movem e, pouco a pouco, desenham o formato de um coração.</p>
+<p class="n"><a href="https://www.geogebra.org/graphing" target="_blank" rel="noopener noreferrer">explorar a matemática no GeoGebra</a></p>
+</section>
+<p class="sig">Com amor. ♡</p>
+<div class="act"><button type="button" id="b1">♥ fogos de coração</button><button type="button" id="b2">✿ girassóis de coração</button><button type="button" id="b3">✦ me cativaste</button></div>
+</main>
+
+<div class="ov" id="o1" role="dialog" aria-modal="true" aria-label="Fogos de artifício em formato de coração" hidden><canvas></canvas><button class="x" type="button">✕ fechar</button><p class="hint">toque para soltar um fogo</p></div>
+<div class="ov" id="o2" role="dialog" aria-modal="true" aria-label="Girassóis feitos de corações" hidden><canvas></canvas><button class="x" type="button">✕ fechar</button><p class="hint">toque para plantar um girassol</p></div>
+<div class="ov" id="o3" role="dialog" aria-modal="true" aria-label="A raposa e o pequeno príncipe" hidden><canvas></canvas><button class="x" type="button">✕ fechar</button><p class="hint">toque para a próxima fala · inspirado em O Pequeno Príncipe, de Saint-Exupéry</p></div>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)},R=document.documentElement,HT="\u2665\uFE0E",MONO="ui-monospace,Menlo,Consolas,'DejaVu Sans Mono',monospace";
+var sz=18;function ap(){R.style.setProperty("--rs",sz+"px")}
+$("#sm").onclick=function(){sz=Math.max(16,sz-1);ap()};
+$("#lg").onclick=function(){sz=Math.min(24,sz+1);ap()};
+$("#rs").onclick=function(){sz=18;ap()};
+R.classList.add("js");
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll(".rv").forEach(function(e){io.observe(e)});
+
+/* coração de ondas */
+(function(){
+var c=$("#wave"),x=c.getContext("2d"),W=640,Hh=460,d=Math.min(window.devicePixelRatio||1,2),st=null;
+c.width=W*d;c.height=Hh*d;x.scale(d,d);
+new IntersectionObserver(function(e){if(e[0].isIntersecting)st=null}).observe(c);
+function hp(t,s,rp,tm){var a=16*Math.pow(Math.sin(t),3),b=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t),w=Math.sin(t*9-tm*2.1)*rp;return{x:W/2+(a+Math.cos(t)*w)*s,y:Hh/2-(b+Math.sin(t)*w)*s}}
+function draw(ts){
+if(st===null)st=ts;var el=(ts-st)/1000,pr=Math.min(1,el/4.5),se=1-Math.max(0,Math.min(1,(el-2.8)/2.2)),pu=1+(el>4.5?Math.sin(el*2.3)*.018:0),col=getComputedStyle(R).getPropertyValue("--heart").trim()||"#b76570";
+x.clearRect(0,0,W,Hh);x.strokeStyle=col;x.lineCap=x.lineJoin="round";
+for(var b=0;b<7;b++){x.beginPath();for(var X=35;X<=W-35;X+=3){var y=105+b*38+Math.sin(X*.025-el*2.4+b*.7)*(12+9*Math.sin(pr*Math.PI))*(1-pr*.45);X===35?x.moveTo(X,y):x.lineTo(X,y)}x.globalAlpha=.12+.06*(1-pr);x.lineWidth=2;x.stroke()}
+var n=Math.floor(360*Math.max(.08,pr));
+[[14,.12],[4,1]].forEach(function(p){x.beginPath();for(var i=0;i<=n;i++){var q=hp(i/360*6.2832,10.4*pu,2.4*se,el);i?x.lineTo(q.x,q.y):x.moveTo(q.x,q.y)}x.globalAlpha=p[1];x.lineWidth=p[0];x.stroke()});
+x.globalAlpha=1;requestAnimationFrame(draw)}
+requestAnimationFrame(draw)})();
+
+/* overlays */
+var cur=null,opener=null;
+function ov(id,build){
+var el=$(id),cv=el.querySelector("canvas"),g=cv.getContext("2d"),w,h,raf,t0,S;
+function rs(){var d=Math.min(window.devicePixelRatio||1,2);w=innerWidth;h=innerHeight;cv.width=w*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0);g.textAlign="center";g.textBaseline="middle"}
+function loop(ts){if(!t0)t0=ts;S.f((ts-t0)/1000,g,w,h);raf=requestAnimationFrame(loop)}
+cv.addEventListener("pointerdown",function(e){S.p(e.clientX,e.clientY)});
+el.querySelector(".x").onclick=function(){o.close()};
+var o={open:function(){opener=document.activeElement;cur=o;el.hidden=false;document.body.style.overflow="hidden";rs();S=build(w,h);t0=0;raf=requestAnimationFrame(loop);el.querySelector(".x").focus()},
+close:function(){cancelAnimationFrame(raf);el.hidden=true;document.body.style.overflow="";cur=null;if(opener)opener.focus()},
+rz:function(){if(!el.hidden){rs();S=build(w,h)}}};
+return o}
+
+function fireworks(w,h){
+var rk=[],pt=[],nx=0,last=0,u=Math.min(w,h)*.25/16,hues=[345,330,45,8,300,20];
+function boom(x,y,hu){[[1,90],[.62,56],[.3,30]].forEach(function(r){for(var i=0;i<r[1];i++){var t=i/r[1]*6.2832,a=16*Math.pow(Math.sin(t),3),b=13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t);pt.push({x:x,y:y,vx:a*u*r[0]*2.4,vy:-b*u*r[0]*2.4,age:0,life:3+Math.random(),hu:hu,j:Math.random()*9})}})}
+function launch(x,ty){rk.push({x:x,y:h,ty:ty,hu:hues[Math.random()*hues.length|0]})}
+return{p:function(x,y){launch(x,y)},f:function(t,g){
+var dt=Math.min(t-last,.05);last=t;
+g.fillStyle="rgba(10,5,16,.25)";g.fillRect(0,0,w,h);
+if(t>nx){launch(w*(.25+Math.random()*.5),h*(.28+Math.random()*.2));nx=t+1.5}
+g.font="16px "+MONO;
+rk=rk.filter(function(r){r.y-=dt*h*.85;g.fillStyle="hsl("+r.hu+",90%,80%)";g.fillText("|",r.x,r.y);g.globalAlpha=.5;g.fillText(":",r.x,r.y+16);g.globalAlpha=.25;g.fillText(".",r.x,r.y+32);g.globalAlpha=1;if(r.y<=r.ty){boom(r.x,r.y,r.hu);return false}return true});
+pt=pt.filter(function(p){p.age+=dt;if(p.age>p.life)return false;
+var e=(1-Math.exp(-2.4*p.age))/2.4,a=1-Math.max(0,(p.age-p.life*.55)/(p.life*.45)),k=Math.max(0,p.age-1.4),ch=p.age<.5?HT:p.age<1.6?"*":p.age<2.4?"+":".";
+if(Math.sin(t*18+p.j)>.85)ch="\u00b7";
+g.globalAlpha=a;g.fillStyle="hsl("+(p.hu+p.j*2)+",95%,"+(62+Math.sin(t*9+p.j)*12)+"%)";g.font=(p.age<.5?20:15)+"px "+MONO;
+g.fillText(ch,p.x+p.vx*e,p.y+p.vy*e+45*k*k);g.globalAlpha=1;return true})}}}
+
+function sunflowers(w,h){
+var fl=[],T=0,n=0,nx=0,gy=h-48,stars=[],i;
+for(i=0;i<70;i++)stars.push({x:Math.random()*w,y:Math.random()*h*.7,c:"+*.\u00b7"[i%4],ph:Math.random()*6});
+function plant(x){if(fl.length>=9)fl.shift();fl.push({x:x,t0:T,H:h*(.34+Math.random()*.26),R:Math.max(34,Math.min(80,Math.min(w,h)*.09)),ph:Math.random()*6})}
+function hrt(g,x,y,s,rot,col){g.save();g.translate(x,y);g.rotate(rot);g.font=s+"px "+MONO;g.fillStyle=col;g.fillText(HT,0,0);g.restore()}
+function draw(g,f){
+var s=Math.min(1,(T-f.t0)/3.4),e=1-Math.pow(1-Math.min(1,s/.65),3),b=Math.max(0,(s-.6)/.4);b=1-Math.pow(1-b,2);
+var sw=Math.sin(T*.9+f.ph)*10,L=f.H*e;
+function X(y){return f.x+sw*Math.pow(y/f.H,2)}
+for(var y=0;y<=L;y+=15){var dx=X(y+15)-X(y);g.fillStyle="#4c9a5b";g.font="15px "+MONO;g.fillText(dx>.5?"/":dx<-.5?"\\":"|",X(y),gy-y)}
+[.3,.55].forEach(function(q,k){var yy=f.H*q;if(L<yy)return;var d=k?1:-1;for(var j=1;j<=4;j++)hrt(g,X(yy)+d*j*11,gy-yy-j*5+j*j*1.3,13-j,d*.5,"#62bf74")});
+if(b<=0)return;
+var hx=X(L),hy=gy-L,Rr=f.R*b;
+for(var r=0;r<2;r++)for(var a=0;a<14;a++){var an=a/14*6.2832+r*.22+Math.sin(T*.8+f.ph)*.03;for(var j=0;j<3;j++){var rd=Rr*(.55+j*.27+r*.1);hrt(g,hx+Math.cos(an)*rd,hy+Math.sin(an)*rd,(11+j*3+r*2)*b,an+1.5708,"hsl("+(42+j*4+r*5)+",100%,"+(56-r*6)+"%)")}}
+var M=Math.floor(110*b);for(var m=0;m<M;m++){var th=m*2.39996,rr=Rr*.55*Math.sqrt(m/110);hrt(g,hx+Math.cos(th)*rr,hy+Math.sin(th)*rr,5+rr/f.R*6,th+1.5708,m%2?"#a0562a":"#6b3418")}}
+return{p:function(x){plant(x)},f:function(t,g){
+T=t;var gr=g.createLinearGradient(0,0,0,h);gr.addColorStop(0,"#0d0a1f");gr.addColorStop(1,"#2d1433");g.fillStyle=gr;g.fillRect(0,0,w,h);
+if(t>nx&&n<7){plant(w*(.12+.76*((n++*.618)%1)));nx=t+1.4}
+g.font="12px "+MONO;g.fillStyle="#f3e3c9";
+stars.forEach(function(s){g.globalAlpha=.25+.45*Math.abs(Math.sin(t*.8+s.ph));g.fillText(s.c,s.x,s.y)});g.globalAlpha=1;
+g.font="15px "+MONO;
+for(var r=0;r<3;r++)for(var x=0;x<w;x+=11){g.fillStyle=r?"#2e6b3d":"#4c9a5b";g.fillText("\"',;^"[(x/11+r*2)%5|0],x+Math.sin(t+x)*(r?0:1.5),gy+8+r*15)}
+fl.slice().forEach(function(f){draw(g,f)})}}}
+
+function raposa(w,h){
+var L=["Para mim, você ainda é um entre milhares de iguais.","Mas, se você me cativar, vamos precisar um do outro.","Seremos únicos no mundo, um para o outro.","Cativar é criar laços, devagar, dia após dia.","O essencial não se vê com os olhos: só o coração enxerga.","Quem cativa fica responsável pelo que cativou.","Me cativaste, Jude Blue. \u2665"],
+T=0,idx=0,ts=0,fr=0,fs=Math.max(10,Math.min(15,w/55)),cw=fs*.6,bt=h*.07,bb=h*.17,H=h-bt-bb,gl=bt+H*.68,u=Math.min(H*.058,w*.05),ax=w*.46,fx=ax-1.5*u,px=ax+1.5*u,cols=Math.ceil(w/cw),rows=Math.ceil(H/fs);
+function hs(a,b){var n=Math.sin(a*127.1+b*311.7)*43758.5453;return n-Math.floor(n)}
+function hl(a,b,c){return"hsl("+(a|0)+","+(b|0)+"%,"+(c|0)+"%)"}
+function wrap(s,m){var o=[],c="";s.split(" ").forEach(function(q){if((c+" "+q).trim().length>m){o.push(c);c=q}else c=(c+" "+q).trim()});o.push(c);return o}
+function cell(x,y,c,r){
+var k=hs(c,r),sy=(y-bt)/H,gy=gl+Math.sin(x*.02)*u*.15,dx,dy,t,s,e,sw=Math.sin(T*1.6+x*.03+k*6),gc=sw>.35?"/":sw<-.35?"\\":"|";
+if(y>gy){var d=Math.min(1,(y-gy)/(bt+H-gy));return[k<.12?"\"":gc,hl(95+k*25,55,18+(1-d)*22+sw*4)]}
+t=(gy-y)/(u*.9);if(t<1&&k<.3*(1-t))return[gc,hl(80+k*40,60,40+sw*6)];
+if(y>gl-7*u&&Math.abs(x-ax)<9*u){
+var x0=px+.7*u,L2=Math.min(5.5*u,(w-x0)*.9);
+if(x>x0&&x<x0+L2){t=(x-x0)/L2;var yc=gl-4.5*u-.9*u*t*t*t+Math.sin(t*7-T*3.2)*.28*u*(.3+t);if(Math.abs(y-yc)<.5*u*(1-.55*t)+.04*u)return["=#%@"[k*4|0],hl(14+t*14,95,48+Math.sin(t*7-T*3.2)*8)]}
+dx=(x-px)/(1.25*u);dy=(y-(gl-4.45*u))/(.45*u);if(dx*dx+dy*dy<1)return["#%@="[k*4|0],hl(16,95,50)];
+dx=x-px;dy=y-(gl-5.7*u);var rr=Math.sqrt(dx*dx+dy*dy),an=Math.atan2(dy,dx),sp=dy<.1*u?1+.5*Math.pow(Math.abs(Math.sin(5*an+.4)),1.5):1;
+if(rr<1.1*u*sp)return[rr>1.1*u?"^":"WM#%"[k*4|0],hl(40+k*6,80,45+(sp-1)*40+k*8)];
+dx=(x-px)/(1.5*u);dy=(y-(gl-2.2*u))/(2.4*u);if(dx*dx+dy*dy<1)return["#%H&"[k*4|0],hl(135,35,22+(dx<0?8:0)+k*8)];
+for(s=-1;s<2;s+=2){e=fx+s*.55*u;t=(y-(gl-4.9*u))/(1.1*u);if(t>0&&t<1&&Math.abs(x-e)<.1*u+t*.4*u)return[t<.3?"^":k<.5?"A":"M",t<.3?hl(15,60,22):hl(22,90,40+t*10)]}
+dx=(x-fx)/(.9*u);dy=(y-(gl-3.4*u))/(.75*u);if(dx*dx+dy*dy<1)return["%@#&"[k*4|0],hl(22+dx*4,92,48+k*8)];
+dx=(x-fx)/u;dy=(y-(gl-1.4*u))/(1.5*u);if(dx*dx+dy*dy<1)return["%#@&"[k*4|0],hl(21,92,44+(dx>0?8:0)+k*8)];
+dx=x-(fx-1.9*u);dy=y-(gl-1.1*u)-(.35+Math.sin(T*1.2)*.05)*dx;t=dx/(1.8*u);e=dy/(.65*u);if(t*t+e*e<1)return["~%&@"[k*4|0],hl(24-t*8,100,50-t*14)]}
+var y1=bt+H*.52+Math.sin(x*.011+1)*u*.9+Math.sin(x*.027)*u*.3;
+if(y>y1)return k<.6?["'\",;"[k*6|0],hl(85+k*20,45,22+(y-y1)/(gl-y1+1)*14)]:null;
+if(y>bt+H*.46+Math.sin(x*.007+4)*u*1.3)return k<.7?[":;+"[k*4|0],hl(62,38,30)]:null;
+var gx=x-w*.68,g2=y-(bt+H*.4),gg=Math.exp(-(gx*gx+g2*g2)/(w*w*.05)),dn=.22+sy*.5+gg*.5;
+if(k<dn){var cl=Math.sin(x*.006+y*.03+T*.05)*Math.sin(x*.013-y*.02)>.55;return[cl?"~":".\u00b7:*+"[k/dn*5|0],hl(46+gg*6,75,cl?80:38+sy*28+gg*25)]}
+return null}
+return{p:function(){idx=(idx+1)%L.length;ts=T},f:function(t,g){
+T=t;if(T-ts>7){idx=(idx+1)%L.length;ts=T}
+if(fr++%2)return;
+g.fillStyle="#120d06";g.fillRect(0,0,w,h);g.font=fs+"px "+MONO;
+for(var r=0;r<rows;r++)for(var c=0;c<cols;c++){var x=(c+.5)*cw,y=bt+(r+.5)*fs,o=cell(x,y,c,r);if(o){g.fillStyle=o[1];g.fillText(o[0],x,y)}}
+var n=2+idx;g.fillStyle="#ff8fa3";for(var q=0;q<n;q++){var ph=(T*.25+q/n)%1;g.globalAlpha=Math.sin(ph*Math.PI);g.font=(12+q%3*3)+"px "+MONO;g.fillText(HT,ax+Math.sin(T*2+q*2)*u+(q-n/2)*u*.4,gl-6*u-ph*u*5)}g.globalAlpha=1;
+g.fillStyle="#000";g.fillRect(0,0,w,bt);g.fillRect(0,h-bb,w,bb);
+var sf=Math.max(13,Math.min(20,w/28));g.font=sf+"px "+MONO;g.fillStyle="#f6d9a0";
+var cw2=g.measureText("M").width,ls=wrap(L[idx],Math.max(14,Math.floor((w-40)/cw2))),left=Math.floor((T-ts)*20),yb=h-bb*.55-(ls.length-1)*sf*.7;
+ls.forEach(function(s,j){g.fillText(s.slice(0,Math.max(0,left)),w/2,yb+j*sf*1.4);left-=s.length+1})}}}
+var A=ov("#o1",fireworks),B=ov("#o2",sunflowers),C=ov("#o3",raposa);
+$("#b1").onclick=function(){A.open()};
+$("#b2").onclick=function(){B.open()};
+$("#b3").onclick=function(){C.open()};
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&cur)cur.close()});
+window.addEventListener("resize",function(){A.rz();B.rz();C.rz()});
+})();
+</script>
+</body>
+</html>
